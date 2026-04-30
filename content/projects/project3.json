@@ -1,0 +1,6 @@
+{
+  "priority": 3,
+  "title": "Games APP ",
+  "shortDescription": "A dynamic Games Hub app built with React.js and Chakra UI, offering a clean and responsive interface for exploring video games. It integrates with the RAWG API to fetch real-time game data, including titles, genres, ratings, and images. The app features intuitive browsing, search, and filtering options, providing users with a smooth and engaging experience to discover and explore games.",
+  "githubLink": "https://github.com/MuhammedFahimKP/GamesHub"
+}

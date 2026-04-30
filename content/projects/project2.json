@@ -1,0 +1,6 @@
+{
+  "priority": 2,
+  "title": "Wild Fab Backend ",
+  "shortDescription": "A scalable backend for an eCommerce clothing store built with Django REST Framework (DRF) and PostgreSQL. It provides secure RESTful APIs for user authentication, product management, cart operations, and order processing. Designed for performance and reliability, it leverages PostgreSQL for robust data handling and DRF for clean, maintainable API architecture, ensuring seamless integration with modern frontend applications",
+  "githubLink": "https://github.com/MuhammedFahimKP/WF-Backend"
+}

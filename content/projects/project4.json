@@ -1,0 +1,6 @@
+{
+  "priority": 4,
+  "title": "Video Mate ",
+  "shortDescription": "VideoMate is a backend-driven video processing app built with Django and FFmpeg, enabling users to upload videos and automatically extract subtitles. The extracted subtitles are stored as text in a PostgreSQL database, ensuring efficient storage and retrieval. The system provides APIs to process videos and return subtitles in standard SRT format, making it easy to integrate with frontend applications for playback and accessibility.",
+  "githubLink": "https://github.com/MuhammedFahimKP/VideoMate"
+}
