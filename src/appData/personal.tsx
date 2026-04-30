@@ -1,4 +1,4 @@
-import { Codepen, Facebook, GithubIcon, Instagram, LinkedIn, X } from '@/utils/icons'
+import { GithubIcon, Instagram, LinkedIn } from '@/utils/icons'
 
 export const socials = [
   { href: 'https://github.com/MuhammedFahimKP', icon: <GithubIcon /> },

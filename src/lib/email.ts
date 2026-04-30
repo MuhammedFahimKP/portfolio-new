@@ -3,10 +3,12 @@ import { EmailTemplate, EmailTemplateProps } from '@/components/email-template'
 
 export const sendEmail = async (reqData: EmailTemplateProps) => {
   const resend = new Resend(process.env.NEXT_PUBLIC_RESEND_API_KEY)
+
+  const toEmail = process?.env?.NEXT_PUBLIC_RECPIENT_EMAIL || ''
   try {
-    const { data, error } = await resend?.emails.send({
-      from: `Acme <${process?.env?.NEXT_PUBLIC_RESEND_FROM_EMAIL}>`,
-      to: [process?.env?.NEXT_PUBLIC_RECPIENT_EMAIL!],
+    const { error } = await resend?.emails.send({
+      from: `Acme <${process?.env?.NEXT_PUBLIC_RESEND_FROM_EMAIL || ''}>`,
+      to: [toEmail],
       subject: 'Hello world',
       react: EmailTemplate(reqData),
     })

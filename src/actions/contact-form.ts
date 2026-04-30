@@ -38,8 +38,8 @@ const action = async (_: { success: boolean; message: string } | null, formData:
       message,
       subject,
     })
-  } catch (error) {
-    console.error('Contact form submission error: ' + error)
+    return { success: true, message: 'Message sent successfully!' }
+  } catch {
     return {
       success: false,
       message: 'Oops! There was a problem submitting your form',
